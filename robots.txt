@@ -1,5 +1,13 @@
-# The Interactive Notebook is a private class app. Please don't list it in search results or AI answers.
-# Crawling is allowed on purpose: Google must be able to open the page to see its "noindex, nosnippet" line and
-# drop it from search. (A "Disallow" here would hide that line, and Google could keep the old listing.)
-User-agent: *
+# The Interactive Notebook is a private class app. Please don't list it in search results.
+
+# Facebook / Messenger link previews: allowed, so a shared link shows the title and app icon.
+# This robot only sees the sign-in page, never anything behind the login.
+User-agent: facebookexternalhit
 Allow: /
+
+User-agent: Facebot
+Allow: /
+
+# Everyone else (Google, Bing and other search engines): keep out.
+User-agent: *
+Disallow: /
