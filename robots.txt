@@ -1,13 +1,16 @@
-# The Interactive Notebook is a private class app. Please don't list it in search results.
+# The Interactive Notebook is a private class app.
+# All robots may visit so they can read the page's "noindex" line, which tells
+# Google, Bing and others NOT to list this app in search results.
+# (Blocking them here would hide that line from them.)
+# Robots only ever see the sign-in page, never anything behind the login.
 
-# Facebook / Messenger link previews: allowed, so a shared link shows the title and app icon.
-# This robot only sees the sign-in page, never anything behind the login.
+# Facebook / Messenger link previews (title, description and app icon).
 User-agent: facebookexternalhit
 Allow: /
 
 User-agent: Facebot
 Allow: /
 
-# Everyone else (Google, Bing and other search engines): keep out.
+# Everyone else, including Google and Bing.
 User-agent: *
-Disallow: /
+Allow: /
